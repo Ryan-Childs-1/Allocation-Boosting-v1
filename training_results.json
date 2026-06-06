@@ -1,0 +1,36 @@
+{
+  "processing_report": {
+    "rows": 909533,
+    "columns": 104,
+    "source_files": 12,
+    "source": "pickle_or_dataframe"
+  },
+  "validation_metrics": {
+    "row_exact_match": 1.0,
+    "row_within_1_flm": 1.0,
+    "row_within_2_flm": 1.0,
+    "large_miss_gt_2_flm_rate": 0.0,
+    "unit_mae": 0.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "predicted_total_units": 223,
+    "actual_total_units": 223,
+    "total_units_error": 0,
+    "summary_rows": 181904,
+    "summary_eligible_rows": 0,
+    "summary_allocated_rows": 0,
+    "summary_total_final_alloc": 0
+  },
+  "metadata": {
+    "created_at_unix": 1780713068.586602,
+    "training_seconds": 223.62345814704895,
+    "rows": 909533,
+    "model_type": "pure_numpy_gradient_boosting_plus_optimizer",
+    "allocate_threshold": 0.48,
+    "review_threshold": 0.55,
+    "uses_sklearn_in_streamlit": false,
+    "uses_sklearn_anywhere": false
+  },
+  "bundle_path": "gb_optimizer_outputs_production/model_bundle.pkl.gz"
+}

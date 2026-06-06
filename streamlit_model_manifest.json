@@ -1,0 +1,14 @@
+{
+  "bundle_path": "/Users/ryanchilds/Desktop/Grad Boosting v1/Trainer/Trainer v3/gb_optimizer_outputs_production/model_bundle.pkl.gz",
+  "bundle_size_mb": 0.036,
+  "metadata": {
+    "created_at_unix": 1780713068.586602,
+    "training_seconds": 223.62345814704895,
+    "rows": 909533,
+    "model_type": "pure_numpy_gradient_boosting_plus_optimizer",
+    "allocate_threshold": 0.48,
+    "review_threshold": 0.55,
+    "uses_sklearn_in_streamlit": false,
+    "uses_sklearn_anywhere": false
+  }
+}
